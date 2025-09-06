@@ -1,8 +1,9 @@
 html{
-    background-color: rgb(245, 141, 193);
+    
     border:5px solid rgb(253, 205, 213);
     border-radius: 20px;
     margin:15px;
+    background-image: url("360_F_208203985_Q7fWgZO85NE5k56qGIwSLRU2lwEnPu2f.jpg");
 }
 h1{
     color: rgb(96, 56, 56);
@@ -65,3 +66,4 @@ img {
   margin: 10px auto;
 }
 
+backgr

@@ -1,8 +1,9 @@
 html{
-    background-color:rgb(229, 170, 235);
+    
     border:5px solid rgb(159, 3, 159);
     border-radius: 20px;
     margin: 15px;
+    background-image: url("purple-gradient-background-5472-x-3648-i2xtxsy5ijm2ik4e.jpg");
 }
 h1{
     color: rgb(81, 22, 22);
