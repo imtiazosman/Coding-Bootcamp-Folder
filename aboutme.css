@@ -2,15 +2,19 @@ html{
     background-color: rgb(245, 141, 193);
     border:5px solid rgb(253, 205, 213);
     border-radius: 20px;
-    margin:10px;
+    margin:15px;
 }
 h1{
     color: rgb(96, 56, 56);
     font-family:'Lucida Handwriting', 'Cursive', sans-serif;
 }
+h2{
+  font-family: "Lucida Console", "Courier New", monospace;
+  color:  rgb(133, 46, 117);}
 p{
   font-family: "Lucida Console", "Courier New", monospace;
-  color:  rgb(190, 66, 167)  
+  color:  rgb(133, 46, 117);
+  font-size: 20px;
 }
 ul{
     
@@ -32,3 +36,32 @@ li{
     font-size: 20px;
     font-family: "Lucida Console", "Courier New", monospace;
 }
+td{
+    
+    color: rgb(96, 56, 56);
+    font-size: 20px;
+    font-family: "Lucida Console", "Courier New", monospace;
+    padding: 10px;
+}
+th{
+    
+    color: rgb(96, 56, 56)
+    font-size: 20px;
+    font-family: "Lucida Console", "Courier New", monospace;
+    padding: 10px
+}
+table, th, td {
+  border: 4px solid rgb(162, 102, 102);
+  border-radius: 25px;
+  border-spacing: 15px;
+}
+
+
+img {
+  width: 400px;
+  height: auto;
+  max-width: 50%;
+  display: block;
+  margin: 10px auto;
+}
+
